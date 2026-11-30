@@ -232,3 +232,18 @@ Tagline: Forgotten Doesn't Mean Lost.
 ## License
 
 Choose and add an appropriate open-source license before distributing this project publicly.
+## KeyPhantom — Security Toolkit
+
+KeyPhantom is a local-first Python security toolkit designed for password analysis, hash identification, wordlist management, and authorized ZIP archive recovery.
+
+### Core Capabilities
+- Password strength and security analysis
+- Hash identification and analysis
+- Authorized ZIP file password recovery
+- Wordlist management
+- Task and hardware monitoring
+- Extensible plugin architecture
+- Local-first operation
+
+### Security Scope
+KeyPhantom is intended for educational, defensive, and authorized security testing. File recovery should only be performed on files you own or have permission to access.
